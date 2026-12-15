@@ -1,0 +1,15 @@
+{
+  "participant_id": {
+    "Description": "Participant identifier"
+  },
+  "experiment": {
+    "Description": "Experiment cohort (1 or 2). Experiments were conducted independently.",
+    "Levels": {
+      "1": "Experiment 1 (subjects A1-A10)",
+      "2": "Experiment 2 (subjects B1-B10)"
+    }
+  },
+  "group": {
+    "Description": "All participants are healthy adults"
+  }
+}

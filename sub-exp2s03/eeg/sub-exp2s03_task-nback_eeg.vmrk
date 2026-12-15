@@ -1,0 +1,10 @@
+Brain Vision Data Exchange Marker File Version 1.0
+; NEMAR BIDS converter
+
+[Common Infos]
+Codepage=UTF-8
+DataFile=sub-exp2s03_task-nback_eeg.eeg
+
+[Marker Infos]
+; #; Type; Description; Position in data points; Duration in data points; Channel Number
+Mk1=New Segment,,1,1,-1

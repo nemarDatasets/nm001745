@@ -1,0 +1,24 @@
+Brain Vision Data Exchange Header File Version 1.0
+; NEMAR BIDS converter
+
+[Common Infos]
+Codepage=UTF-8
+DataFile=sub-exp2s08_task-nback_eeg.eeg
+MarkerFile=sub-exp2s08_task-nback_eeg.vmrk
+DataFormat=BINARY
+DataOrientation=MULTIPLEXED
+DataType=TIMEDOMAIN
+NumberOfChannels=5
+DataPoints=245142
+SamplingInterval=3906.250000
+
+[Binary Infos]
+BinaryFormat=IEEE_FLOAT_32
+
+[Channel Infos]
+; Ch<n>=<Name>,<RefName>,<Resolution in µV>
+Ch1=TP9,,1,µV
+Ch2=AF7,,1,µV
+Ch3=AF8,,1,µV
+Ch4=TP10,,1,µV
+Ch5=RightAUX,,1,µV

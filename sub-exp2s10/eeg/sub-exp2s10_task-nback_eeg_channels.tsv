@@ -1,0 +1,6 @@
+name	type	units	sampling_frequency	status	description
+TP9	EEG	uV	256	good	Muse EEG channel
+AF7	EEG	uV	256	good	Muse EEG channel
+AF8	EEG	uV	256	good	Muse EEG channel
+TP10	EEG	uV	256	good	Muse EEG channel
+RightAUX	MISC	uV	256	good	Auxiliary channel (Right AUX)

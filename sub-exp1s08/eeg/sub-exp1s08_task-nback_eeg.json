@@ -1,0 +1,18 @@
+{
+  "TaskName": "nback",
+  "TaskDescription": "Participants performed an auditory n-back cognitive task under different sensory stimulation conditions (no music, relaxing music, stressful music, new music). EEG recorded with Muse wearable headset.",
+  "InstitutionName": "University of Houston",
+  "PowerLineFrequency": 60,
+  "SamplingFrequency": 256.0,
+  "EEGChannelCount": 4,
+  "MiscChannelCount": 1,
+  "EEGReference": "n/a",
+  "EEGGround": "n/a",
+  "SoftwareFilters": "n/a",
+  "HardwareFilters": "n/a",
+  "RecordingDuration": 1154.426,
+  "EEGPlacementScheme": "TP9, AF7, AF8, TP10 (Muse standard montage)",
+  "DeviceSerialNumber": "n/a",
+  "Manufacturer": "Muse (Interaxon Inc.)",
+  "ManufacturersModelName": "Muse EEG Headset"
+}

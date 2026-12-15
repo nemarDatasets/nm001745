@@ -1,0 +1,17 @@
+{
+  "onset": {
+    "LongName": "Event onset",
+    "Units": "s"
+  },
+  "duration": {
+    "LongName": "Event duration",
+    "Units": "s"
+  },
+  "trial_type": {
+    "LongName": "Trial type",
+    "Description": "Tag marker from Muse app indicating experiment block boundary.",
+    "Levels": {
+      "tag": "Muse app event tag"
+    }
+  }
+}
