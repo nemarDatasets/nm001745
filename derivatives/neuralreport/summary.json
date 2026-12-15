@@ -1,0 +1,10 @@
+{
+  "dataset_id": "nm001745",
+  "dataset": "Regulation of Brain Cognitive States through Auditory, Gustatory, and Olfactory Stimulation with Wearable Monitoring",
+  "n_subjects": 20,
+  "n_recordings": 20,
+  "recording_hours": 6.2,
+  "modality": "eeg",
+  "source_doi": "10.13026/jr6f-wc85",
+  "qc_passed": true
+}
