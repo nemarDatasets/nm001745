@@ -1,50 +1,20 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Regulation of Brain Cognitive States through Auditory, Gustatory, and Olfactory Stimulation with Wearable Monitoring",
+  "description": "Wearable EEG recordings from 20 healthy adults performing an auditory n-back cognitive task under four sensory conditions: no music, relaxing music, stressful music, and new music. Signals were acquired with a five-channel Muse headset at 256 Hz during auditory, gustatory, and olfactory stimulation. The data are organized as two independent experiments of ten participants each, and were converted to BIDS from the PhysioNet deposit.",
+  "methods_description": "EEG was recorded with a Muse wearable headset (TP9, AF7, AF8, TP10, Right AUX) at 256 Hz while participants performed 1-back and 2-back auditory n-back blocks under different music conditions. Events come from Muse app tag markers delimiting experimental blocks.",
+  "license": "ODC-By-1.0",
+  "dataset_type": "raw",
   "authors": {
     "Fekri Azgomi, Hamid": {},
     "Branco, Lilian": {},
     "Amin, Md Rafiul": {},
     "Khazaei, Sahar": {},
-    "Faghih, Rose T.": {}
+    "Faghih, Rose T.": {},
+    "Branco, Luciano": {},
+    "Khazaei, Saman": {}
   },
-  "related_identifiers": [
-    {
-      "identifier": "10.13026/jr6f-wc85",
-      "identifier_type": "DOI",
-      "relation_type": "IsDerivedFrom"
-    },
-    {
-      "identifier": "https://github.com/nemarDatasets/nm001745",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "https://nemar.org/dataset/nm001745",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    }
-  ],
-  "title": "Regulation of Brain Cognitive States through Auditory, Gustatory, and Olfactory Stimulation with Wearable Monitoring",
-  "license": "ODC-By-1.0",
-  "dataset_type": "raw",
-  "resource_type_general": "Dataset",
-  "modalities": [
-    "eeg"
-  ],
-  "resource_type_specific": "EEG Dataset",
-  "sizes": [
-    "109 MB (21 files)"
-  ],
-  "formats": [
-    ".eeg",
-    ".json",
-    ".tsv",
-    ".vhdr",
-    ".vmrk"
-  ],
-  "description": "Wearable EEG recordings from 20 healthy adults performing an auditory n-back cognitive task under four sensory stimulation conditions: no music, relaxing music, stressful music, and new music. Data were acquired with a Muse headset (5 channels, 256 Hz) across two independent experiments, supporting research on regulating brain cognitive states through auditory, gustatory, and olfactory stimulation.",
-  "methods_description": "EEG was recorded with a Muse wearable headset (TP9, AF7, AF8, TP10, Right AUX; 256 Hz) while participants performed 1-back and 2-back auditory n-back blocks during different music conditions. Events derive from Muse app tag markers delimiting experiment blocks.",
   "keywords": [
     {
       "term": "EEG"
@@ -63,10 +33,39 @@
     },
     {
       "term": "Muse headset"
-    },
-    {
-      "term": "Olfactory Perception"
     }
   ],
-  "source_hash": "9f222e34e59d82cfc562b539fdf7d7c0b65bd6497f5ee18029defc64a88da174"
+  "related_identifiers": [
+    {
+      "identifier": "10.13026/jr6f-wc85",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001745",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001745",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "sizes": [
+    "109 MB (21 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".json",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "source_hash": "a6f7a1afb3fbb0c7791c56af71ae28ff34814e2cfb82c91158eea6759b639e66"
 }
