@@ -1,3 +1,4 @@
 1.0.0 2026-12-15
   - Corrected two creator first names in Authors to match the PhysioNet record
+  - Renamed events/channels sidecars to BIDS-valid names (no _eeg suffix before _events/_channels)
   - Initial BIDS conversion from PhysioNet 10.13026/jr6f-wc85
