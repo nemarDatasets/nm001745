@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Regulation of Brain Cognitive States through Auditory, Gustatory, and Olfactory Stimulation with Wearable Monitoring",
-  "description": "Wearable EEG recordings from 20 healthy adults performing an auditory n-back cognitive task under four sensory conditions: no music, relaxing music, stressful music, and new music. Signals were acquired with a five-channel Muse headset at 256 Hz during auditory, gustatory, and olfactory stimulation. The data are organized as two independent experiments of ten participants each, and were converted to BIDS from the PhysioNet deposit.",
-  "methods_description": "EEG was recorded with a Muse wearable headset (TP9, AF7, AF8, TP10, Right AUX) at 256 Hz while participants performed 1-back and 2-back auditory n-back blocks under different music conditions. Events come from Muse app tag markers delimiting experimental blocks.",
+  "description": "Wearable EEG recordings from 20 healthy adults performing an auditory n-back cognitive task (1-back and 2-back) under four sensory stimulation conditions: no music, relaxing music, stressful music, and new music. Data were collected with a Muse headset (5 channels, 256 Hz) across two independent experiments, alongside auditory, gustatory, and olfactory stimulation. The BIDS conversion includes EEG in BrainVision format and event markers derived from Muse app tags.",
+  "methods_description": "EEG was recorded at 256 Hz using a Muse wearable headset (TP9, AF7, AF8, TP10, Right AUX) while participants performed an auditory n-back task under different music conditions. Events come from Muse app tag markers delimiting experimental blocks.",
   "license": "ODC-By-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -33,6 +33,9 @@
     },
     {
       "term": "Muse headset"
+    },
+    {
+      "term": "olfactory stimulation"
     }
   ],
   "related_identifiers": [
@@ -62,7 +65,9 @@
   ],
   "formats": [
     ".eeg",
+    ".html",
     ".json",
+    ".md",
     ".tsv",
     ".vhdr",
     ".vmrk"
