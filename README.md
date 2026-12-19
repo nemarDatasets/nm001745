@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001745-blue)](https://doi.org/10.82901/nemar.nm001745)
+
 # Regulation of Brain Cognitive States through Auditory, Gustatory, and Olfactory Stimulation with Wearable Monitoring
 
 **Source:** https://physionet.org/content/brain-wearable-monitoring/1.0.0/
