@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Regulation of Brain Cognitive States through Auditory, Gustatory, and Olfactory Stimulation with Wearable Monitoring",
-  "description": "Wearable EEG recordings from 20 healthy adults performing an auditory n-back cognitive task (1-back and 2-back) under four sensory stimulation conditions: no music, relaxing music, stressful music, and new music. Data were collected with a Muse headset (5 channels, 256 Hz) across two independent experiments, alongside auditory, gustatory, and olfactory stimulation. The BIDS conversion includes EEG in BrainVision format and event markers derived from Muse app tags.",
-  "methods_description": "EEG was recorded at 256 Hz using a Muse wearable headset (TP9, AF7, AF8, TP10, Right AUX) while participants performed an auditory n-back task under different music conditions. Events come from Muse app tag markers delimiting experimental blocks.",
+  "description": "Wearable EEG recordings from 20 healthy adults performing an auditory n-back cognitive task under four sensory conditions: no music, relaxing music, stressful music, and new music. Data were collected with a Muse headset (5 channels, 256 Hz) across two independent experiments, alongside auditory, gustatory, and olfactory stimulation. The dataset supports research on regulating brain cognitive states with wearable monitoring.",
+  "methods_description": "EEG was recorded at 256 Hz with a Muse wearable headset (TP9, AF7, AF8, TP10, Right AUX) while participants completed 1-back and 2-back auditory n-back blocks under different music conditions. Events derive from Muse app tag markers that mark block boundaries. Data were converted to BIDS in BrainVision format.",
   "license": "ODC-By-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -20,7 +20,7 @@
       "term": "EEG"
     },
     {
-      "term": "wearable monitoring"
+      "term": "wearable EEG"
     },
     {
       "term": "n-back task"
@@ -29,13 +29,36 @@
       "term": "music"
     },
     {
-      "term": "cognitive state"
+      "term": "Cognition",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D003071"
     },
     {
-      "term": "Muse headset"
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    },
+    {
+      "term": "Music",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D009146"
+    },
+    {
+      "term": "Stress, Psychological",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D013315"
     },
     {
       "term": "olfactory stimulation"
+    },
+    {
+      "term": "gustatory stimulation"
+    },
+    {
+      "term": "stress"
+    },
+    {
+      "term": "Muse headset"
     }
   ],
   "related_identifiers": [
@@ -70,7 +93,8 @@
     ".md",
     ".tsv",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "source_hash": "a6f7a1afb3fbb0c7791c56af71ae28ff34814e2cfb82c91158eea6759b639e66"
+  "source_hash": "8a17308ab62dc57786292bd7f611ac10bfb37472e61b86b7d2a50005227d690f"
 }
